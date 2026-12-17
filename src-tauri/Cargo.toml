@@ -5,7 +5,6 @@ description = "Explorador de archivos estilo Arke para Linux — Tauri v2 + Reac
 authors = ["Samuel Cegovia samuel.cegovia@gmail.com"]
 license = "GPL-3.0-or-later"
 repository = "https://github.com/samuelcegovia/file_explorer"
-homepage = "https://github.com/samuelcegovia/file_explorer"
 edition = "2021"
 [lib]
 name = "file_explorer_lib"

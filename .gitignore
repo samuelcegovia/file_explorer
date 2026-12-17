@@ -10,3 +10,5 @@ src-tauri/gen/schemas/
 coverage/
 *.tmp
 *.hdr
+proyecto.txt
+fix.sh
