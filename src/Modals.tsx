@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 Samuel Cegovia <samuel.cegovia@gmail.com> · https://github.com/samuelcegovia/
 import { useEffect, useRef, useState } from "react";
 import type { ReactNode } from "react";
 import { ArrowUp, ChevronRight, File, Folder, HardDrive, Loader2 } from "lucide-react";

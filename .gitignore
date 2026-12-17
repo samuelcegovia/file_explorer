@@ -8,3 +8,5 @@ src-tauri/gen/schemas/
 .vscode/
 .idea/
 coverage/
+*.tmp
+*.hdr

@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+// Copyright (c) 2026 Samuel Cegovia <samuel.cegovia@gmail.com> · https://github.com/samuelcegovia/
 import { AlertTriangle, CheckCircle2, Info, Undo2 } from "lucide-react";
 
 export interface Toast { id: number; msg: string; kind: "ok" | "err" | "info"; undo?: string[] }
