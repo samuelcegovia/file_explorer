@@ -1,0 +1,31 @@
+[package]
+name = "file_explorer"
+version = "0.2.0"
+description = "Explorador de archivos estilo Arke para Linux — Tauri v2 + React + Rust"
+authors = ["Samuel Cegovia samuel.cegovia@gmail.com"]
+license = "GPL-3.0-or-later"
+repository = "https://github.com/samuelcegovia/file_explorer"
+homepage = "https://github.com/samuelcegovia/file_explorer"
+edition = "2021"
+[lib]
+name = "file_explorer_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+dirs = "6"
+trash = "5"
+open = "5"
+sysinfo = "0.33"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+tar = "0.4"
+flate2 = "1"
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = 3
+strip = true
+panic = "abort"
